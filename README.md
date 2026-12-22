@@ -34,6 +34,7 @@ These contributors interact directly with Monocle users or prospective community
 * [Community Stewards](https://github.com/monocle-network/roles/issues/7)
 * [Support Contributors](https://github.com/monocle-network/roles/issues/5)
 * [Arbitrators](https://github.com/monocle-network/roles/issues/4)
+* [Mediators](https://github.com/monocle-network/roles/issues/14)
 
 ### 🖥️ Network-Facing Roles
 These contributors interact directly with the core infrastructure to provide a smooth experience on our peer-to-peer network and related online deployments.
